@@ -4,4 +4,4 @@
 * 4. [UI](https://github.com/MrVulture33/PhotoTectonic-Studios/wiki#ui)
 * 5. [Audio](https://github.com/MrVulture33/PhotoTectonic-Studios/wiki#audio)
 * 6. [Art](https://github.com/MrVulture33/PhotoTectonic-Studios/wiki#art)
-* 7. External links
+* 7. [External links](https://github.com/MrVulture33/PhotoTectonic-Studios/wiki#external-links)
