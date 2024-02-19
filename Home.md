@@ -7,102 +7,16 @@ https://mrvulture33.github.io/PhotoTectonic-Studios/
 *José Tur de Zarandieta*
 
 
-*Tomás Hurthley*
+*Tomás Heurtley*
 
 ## General Analysis
 
-
-
-.
-
-
-
-
-
-
 ## Design
-
-
-
-.
-
-
-
-
-
-
-
-
-
-
-
-
 
 ## UI
 
-
-
-
-
-
-
-.
-
-
-
-
-
 ## Audio
 
-
-
-
-
-
-
-.
-
-
-
-
-
-
-
- 
 ## Art
 
-
-
-
-
-
-
-
-
-
-
-.
-
-
-
-
-
-
-
-
 ## External Links
-
-
-
-
-
-
-.
-
-
-
-
-
-
-
-
