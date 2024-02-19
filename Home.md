@@ -2,4 +2,22 @@
 
 ## Members
 
-*Pepe*
+*José Tur de Zarandieta*
+
+
+*Tomás Hurthley*
+
+## General Analysis
+
+
+## Design
+
+
+## UI
+
+
+## Audio
+
+ 
+## Art
+
