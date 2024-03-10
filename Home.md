@@ -49,12 +49,7 @@ We don't own any of the information or images of this wiki. Vampire Killer and a
 * 7. [External links](https://github.com/MrVulture33/PhotoTectonic-Studios/wiki#external-links)
 
 
-## General Analysis
 
-### Genre
-
-
-### Similar Titles
 
 
 
