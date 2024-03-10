@@ -8,7 +8,7 @@ https://mrvulture33.github.io/PhotoTectonic-Studios/
 
 Vampire Killer is an action platform-based 2D game developed by Konami //add link// for MSX2 //add link// released in 1986.
 
-The game consists of 18 labyrinthic stages which are completed when beating the stage boss. For the player to advance, it must find the keys that unlock the following stages, and as the game progresses the player will be able to obtain new weapons by breaking the candle stands, purchasing from hidden merchants or unlocking key-locked chests. 
+The game consists of 18 labyrinthic stages which are completed when beating the stage boss. For the player to advance, it must find the keys that unlock the following stages, and as the game progresses the player will be able to obtain new weapons by breaking the candle stands, purchasing from hidden merchants or unlocking key-locked chests. Some items will affect the player's conditions and how the game affects it, but all these effects and its accumulated objects will disappear once the player passes through to the next level (all but a map and the number of lives they had).
 
 //add image of the game and the title//
 
@@ -16,11 +16,20 @@ The game consists of 18 labyrinthic stages which are completed when beating the 
 ## Members
 
 [José Tur de Zarandieta](https://github.com/JoseTurdeZarandieta)
+- Documentation
+- Design
+- Code
+- Q&A
 
-*Tomás Heurtley*
+*Tomás Heurtley* //añadir enlace de tu cuenta github
+- Art and UI
+- Design
+- Code
+- Q&A
 
-//añadir enlace
+**Disclaimer**
 
+We don't own any of the information or images of this wiki. Vampire Killer and all of the content used for the wiki is property of Konami. Every piece of content is used and can be used by anyone for non-commercial projects.
 
 
 
