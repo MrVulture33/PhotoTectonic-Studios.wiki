@@ -34,6 +34,7 @@ The objective of the game is to slay and seal Count Dracula and restore the peac
 - Code
 - Q&A
 
+## Index
 
 * 0. [Title](https://github.com/MrVulture33/PhotoTectonic-Studios/wiki#phototectonic-studios)
 * 1. [Members](https://github.com/MrVulture33/PhotoTectonic-Studios/wiki#members)
