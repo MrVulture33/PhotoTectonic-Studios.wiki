@@ -1,13 +1,16 @@
 ### PHOTOTECTONIC STUDIOS
 
+https://mrvulture33.github.io/PhotoTectonic-Studios/
+
 ## Members
 
 *José Tur de Zarandieta*
 
+https://github.com/JoseTurdeZarandieta
 
 *Tomás Heurtley*
 
-https://mrvulture33.github.io/PhotoTectonic-Studios/
+//añadir enlace
 
 ## General Analysis
 
