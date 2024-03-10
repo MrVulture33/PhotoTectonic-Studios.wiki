@@ -1,4 +1,4 @@
-### PHOTOTECTONIC STUDIOS
+# PHOTOTECTONIC STUDIOS
 
 https://mrvulture33.github.io/PhotoTectonic-Studios/
 
