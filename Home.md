@@ -24,7 +24,7 @@ The objective of the game is to slay and seal Count Dracula and restore the peac
 - Code
 - Q&A
 
-*Tomás Heurtley* //añadir enlace de tu cuenta github
+[Tomás Heurtley](https://github.com/MrVulture33)
 - Art and UI
 - Design
 - Code
