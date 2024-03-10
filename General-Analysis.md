@@ -1,1 +1,6 @@
-Welcome to the PhotoTectonic-Studios wiki!
+# General Analysis
+
+## Genre
+
+
+## Similar Titles
