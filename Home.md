@@ -34,6 +34,15 @@ The objective of the game is to slay and seal Count Dracula and restore the peac
 We don't own any of the information or images of this wiki. Vampire Killer and all of the content used for the wiki is property of Konami. Every piece of content is used and can be used by anyone for non-commercial projects.
 
 
+* 0. [Title](https://github.com/MrVulture33/PhotoTectonic-Studios/wiki#phototectonic-studios)
+* 1. [Members](https://github.com/MrVulture33/PhotoTectonic-Studios/wiki#members)
+* 2. [General Analysis](https://github.com/MrVulture33/PhotoTectonic-Studios/wiki#general-analysis)
+* 3. [Design](https://github.com/MrVulture33/PhotoTectonic-Studios/wiki#design)
+* 4. [UI](https://github.com/MrVulture33/PhotoTectonic-Studios/wiki#ui)
+* 5. [Audio](https://github.com/MrVulture33/PhotoTectonic-Studios/wiki#audio)
+* 6. [Art](https://github.com/MrVulture33/PhotoTectonic-Studios/wiki#art)
+* 7. [External links](https://github.com/MrVulture33/PhotoTectonic-Studios/wiki#external-links)
+
 
 ## General Analysis
 
