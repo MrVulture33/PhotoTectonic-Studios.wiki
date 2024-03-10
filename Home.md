@@ -5,6 +5,7 @@
 https://mrvulture33.github.io/PhotoTectonic-Studios/
 
 # **`VAMPIRE KILLER`**
+![Game Title](https://www.castlevaniacrypt.com/wp-content/img/vk/logos/vk-04.png)
 
 Vampire Killer is an action platform-based 2D game developed by Konami //add link// for MSX2 //add link// released in 1986.
 
