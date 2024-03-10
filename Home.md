@@ -13,9 +13,7 @@ Vampire Killer is an action platform-based 2D game developed by Konami //add lin
 
 ## Members
 
-*José Tur de Zarandieta*
-
-https://github.com/JoseTurdeZarandieta
+[José Tur de Zarandieta](https://github.com/JoseTurdeZarandieta)
 
 *Tomás Heurtley*
 
