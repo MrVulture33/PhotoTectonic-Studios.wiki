@@ -1,6 +1,6 @@
-# General Analysis
-
-## Genre
 
 
-## Similar Titles
+# Genre
+
+
+# Similar Titles
