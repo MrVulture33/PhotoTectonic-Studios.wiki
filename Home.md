@@ -4,7 +4,7 @@
 
 https://mrvulture33.github.io/PhotoTectonic-Studios/
 
-# Game Title
+## Game Title
 ![Game Title](https://www.castlevaniacrypt.com/wp-content/img/vk/logos/vk-05.png)
 
 _Vampire Killer Logo_
