@@ -47,6 +47,13 @@ We don't own any of the information or images of this wiki. Vampire Killer and a
 
 ## General Analysis
 
+###Genre
+
+
+###Similar Titles
+
+
+
 ## Design
 
 ## UI
